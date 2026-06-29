@@ -1,0 +1,63 @@
+OptiFormulate - ML Modeling Validation Performance (5-Fold CV)
+=================================================================
+
+Target Property: refractive_index
+----------------------------------------
+  Model: Ridge
+    Train R2: 0.9208 | Test R2: 0.9036
+    Train RMSE: 0.0132 | Test RMSE: 0.0145
+  Model: RandomForest
+    Train R2: 0.9901 | Test R2: 0.9294
+    Train RMSE: 0.0047 | Test RMSE: 0.0119
+  Model: GPR
+    Train R2: 0.9991 | Test R2: 0.9745
+    Train RMSE: 0.0014 | Test RMSE: 0.0075
+
+Target Property: transmittance_%
+----------------------------------------
+  Model: Ridge
+    Train R2: 0.6782 | Test R2: 0.6018
+    Train RMSE: 20.5283 | Test RMSE: 22.2642
+  Model: RandomForest
+    Train R2: 0.9597 | Test R2: 0.6899
+    Train RMSE: 7.2635 | Test RMSE: 19.2848
+  Model: GPR
+    Train R2: 0.9997 | Test R2: 0.6833
+    Train RMSE: 0.6074 | Test RMSE: 19.8681
+
+Target Property: haze_%
+----------------------------------------
+  Model: Ridge
+    Train R2: 0.6755 | Test R2: 0.5987
+    Train RMSE: 20.8196 | Test RMSE: 22.6040
+  Model: RandomForest
+    Train R2: 0.9600 | Test R2: 0.6929
+    Train RMSE: 7.3114 | Test RMSE: 19.4963
+  Model: GPR
+    Train R2: 0.9997 | Test R2: 0.6825
+    Train RMSE: 0.6788 | Test RMSE: 19.9933
+
+Target Property: dispersion_stability_score
+----------------------------------------
+  Model: Ridge
+    Train R2: 0.4934 | Test R2: 0.4036
+    Train RMSE: 24.4371 | Test RMSE: 26.4462
+  Model: RandomForest
+    Train R2: 0.9701 | Test R2: 0.8338
+    Train RMSE: 5.9113 | Test RMSE: 13.8854
+  Model: GPR
+    Train R2: 0.9998 | Test R2: 0.5463
+    Train RMSE: 0.5269 | Test RMSE: 23.0453
+
+Target Property: composite_CTE
+----------------------------------------
+  Model: Ridge
+    Train R2: 0.8870 | Test R2: 0.8688
+    Train RMSE: 1.1996 | Test RMSE: 1.2895
+  Model: RandomForest
+    Train R2: 0.9805 | Test R2: 0.8502
+    Train RMSE: 0.4980 | Test RMSE: 1.3694
+  Model: GPR
+    Train R2: 0.9377 | Test R2: 0.8676
+    Train RMSE: 0.8829 | Test RMSE: 1.2875
+
